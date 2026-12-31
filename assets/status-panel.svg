@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="206" viewBox="0 0 1200 206" role="img" aria-label="Homelab and environment">
+<title>Homelab and environment</title>
+<style>
+.hdr{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;font-weight:700;letter-spacing:2px}
+.k{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px;font-weight:600;fill:#c0caf5}
+.k2{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px;font-weight:600;fill:#7aa2f7}
+.v{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px;fill:#a9b1d6}
+.dim{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;fill:#565f89}
+.led{fill:#9ece6a;animation:pulse 3.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){.led{animation:none;opacity:1}}
+</style>
+<rect x="0.5" y="0.5" width="1199" height="205" rx="16" fill="#1a1b26" stroke="#292e42"/>
+<line x1="600" y1="28" x2="600" y2="178" stroke="#292e42" stroke-width="1"/>
+
+<!-- Left: Homelab -->
+<text class="hdr" x="44" y="50" fill="#7dcfff">// HOMELAB</text>
+<text class="dim" x="556" y="50" text-anchor="end">pve-01</text>
+
+<circle class="led" cx="50" cy="83" r="4" style="animation-delay:0s"/>
+<text class="k" x="66" y="88">proxmox ve</text>
+<text class="v" x="556" y="88" text-anchor="end">hypervisor · vms &amp; lxc</text>
+
+<circle class="led" cx="50" cy="113" r="4" style="animation-delay:0.9s"/>
+<text class="k" x="66" y="118">pfsense</text>
+<text class="v" x="556" y="118" text-anchor="end">firewall · 4 vlans · tailscale</text>
+
+<circle class="led" cx="50" cy="143" r="4" style="animation-delay:1.8s"/>
+<text class="k" x="66" y="148">wazuh + grafana</text>
+<text class="v" x="556" y="148" text-anchor="end">siem · metrics &amp; logs</text>
+
+<circle class="led" cx="50" cy="173" r="4" style="animation-delay:2.7s"/>
+<text class="k" x="66" y="178">truenas</text>
+<text class="v" x="556" y="178" text-anchor="end">storage · nightly backups</text>
+
+<!-- Right: Environment -->
+<text class="hdr" x="644" y="50" fill="#bb9af7">// ENVIRONMENT</text>
+<text class="dim" x="1156" y="50" text-anchor="end">madrid</text>
+
+<text class="k2" x="644" y="88">languages</text>
+<text class="v" x="772" y="88">Rust · Python · Go · C</text>
+
+<text class="k2" x="644" y="118">systems</text>
+<text class="v" x="772" y="118">Linux · Proxmox · Docker · Networking</text>
+
+<text class="k2" x="644" y="148">security</text>
+<text class="v" x="772" y="148">SIEM · VLANs · Hardening</text>
+
+<text class="k2" x="644" y="178">daily</text>
+<text class="v" x="772" y="178">Zein · Ghostty · Rex · OmniWM</text>
+</svg>
