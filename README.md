@@ -19,6 +19,9 @@
 - **[music-infra ↗](https://github.com/PabloAlcoleaSesse/music-infra)** &nbsp;`Python` `Proxmox` `Docker`
   <br />Self-hosted multi-user music streaming and automated acquisition stack on Proxmox VE.
 
+- **[dotfiles ↗](https://github.com/PabloAlcoleaSesse/dotfiles)** &nbsp;`GNU Stow` `zsh` `Ghostty`
+  <br />My macOS setup: zsh, Git, Starship, Ghostty and shared AI agent instructions, linked with GNU Stow.
+
 <br />
 
 <p align="center">
